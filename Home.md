@@ -1,17 +1,9 @@
-# Github 加速站收集与检测
+欢迎来到国内开发镜像加速参考仓库
 
-## Github Proxy
+本仓库与Wiki初衷是对于WSL2与Docker Desktop这两位**官方文档残缺**的代理“老难户”给出量身定制的在中国大陆顺利进行前后端开发访问的方案
 
-支持GitHub （Git Clone、Releases、Archive、Gist、Raw） 文件加速访问，提升下载体验。
+## 参考文档
 
-[**链接直达**](https://github.akams.cn/)
+正在逐渐完善，请查看本Wiki目录。
 
-## 推荐使用的文件加速姿势
-
-### 少量小文件
-
-https://gh.llkk.cc
-
-### 大文件与仓库（多线程）
-
-https://github.akams.cn 内进行节点检测，负载小、处理请求快的节点优先
+任何对于中国大陆地区开发访问的需求均可提issue或讨论，也鼓励为思路清晰的文档编写与整理创建拉取请求
