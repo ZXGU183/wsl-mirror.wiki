@@ -14,4 +14,4 @@ https://docker.xuanyuan.me/
 
 ### 在 `Dockerfile` 显式声明源
 
-[这个项目的本地构建配置](https://github.com/ZXGU183/biliup/blob/master/DockerfileLocal)中注释提供的选项有APT、NPM和Github加速的写法供参考
+[这个项目的本地构建配置](https://github.com/ZXGU183/biliup/blob/master/DockerfileLocal)中注释提供的选项有APT、NPM、PyPI和Github加速的写法供参考
