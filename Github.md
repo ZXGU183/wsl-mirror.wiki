@@ -15,3 +15,7 @@ https://gh.llkk.cc
 ### 大文件与仓库（多线程）
 
 https://github.akams.cn 内进行节点检测，负载小、处理请求快的节点优先
+
+### Git Submodule
+
+编辑 `.gitmodules` 内的url，将其中的 `https://github.com` 替换为 `https://github.geekery.cn/https://github.com` 
